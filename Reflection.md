@@ -31,6 +31,7 @@ catchup days
 2/15
 
 Confusion matrix and CNN Kaggle assignment on MNIST digit data.
+https://github.com/gondore/Surestart-trainee-work/blob/main/extension-data-first-cnn.ipynb
 
 2/16
 
