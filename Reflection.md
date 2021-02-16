@@ -16,5 +16,24 @@ I did a side walkthrough project today based off of the book _Hands-On Machine L
 2. I noticed that that running samples took longer to load. Loading image samples on sklearn represented images in a whole array number format while using Keras represents images in a x b form. The data had to be preprocessed before models could be deployed since images needed to be scaled and a grayscale is used for recognition rather than the original colors.
 
 2/11
+
 I can use simple convolutional neural networks on a dataset of lung CT scans of people that have contracted covid-19 and people that do not to create a model that can predict whether someone has covid or not based off of their lung CT scan alone. I can train a model that can pickup certain discrepancies between covid positive lungs and regular ones and make more accurate predictions based off of the inputs. I think I have to take an extra step with jpg and png image types, but I am not sure if it will afect the process. I notice that there are only 275 scans, which is reasonable because it is difficult to access public medical records of patients with censure rights in the US.
 https://www.kaggle.com/luisblanche/covidct?select=CT_NonCOVID
+
+2/12
+
+Sarcasm detection assignment: https://github.com/gondore/Surestart-trainee-work/blob/main/sarcasm%20detection.ipynb 80% accuracy
+
+2/13-14
+
+catchup days
+
+2/15
+
+Confusion matrix and CNN Kaggle assignment on MNIST digit data.
+
+2/16
+
+Similarly to how specific neurons pick up certain attributes of images in a neural network classifier like color and specific edges, the same method was unintentionally applied because the model replicated biases that have no connection to the real attributes that a recruiter would watch out for. Amazon has many job applicants, so they may employ a machine learning model to free up time and flush away the entirely unfavorable people. However, in a society filled with many biases, there is bound to be at least one bias in the model when using data in a world where all variable counts are not equal. HR's may have a bad day and input their favorable candidates more off of personal preferences than actual workplace value by choosing a person over another for their appearance and background field of experience. A certain race of people may just have less representation, and the model will automatically deny more of the minority race in an effort to uphold the stark difference in recruitment ratio between races. I chose this model because I often hear about people purposefully including specific keywords in their resume just to be accepted by a model. It helps depict the problem that unbiased users must face whether or not they should expend more time and money on finding candidates, or save more time and money to expend their time on more productive assignments.
+
+A Dive into Ethics: I can use confusion matrices to determine the biases in my model and fine tune it. There may be more data representation of a specific group, and I could omit it in place for other diverse groups to express my preference for diversity to the model. If I want a holistic model, I should be meticulous with the source and type of data I will use before automating and generalizing.
