@@ -38,3 +38,20 @@ https://github.com/gondore/Surestart-trainee-work/blob/main/extension-data-first
 Similarly to how specific neurons pick up certain attributes of images in a neural network classifier like color and specific edges, the same method was unintentionally applied because the model replicated biases that have no connection to the real attributes that a recruiter would watch out for. Amazon has many job applicants, so they may employ a machine learning model to free up time and flush away the entirely unfavorable people. However, in a society filled with many biases, there is bound to be at least one bias in the model when using data in a world where all variable counts are not equal. HR's may have a bad day and input their favorable candidates more off of personal preferences than actual workplace value by choosing a person over another for their appearance and background field of experience. A certain race of people may just have less representation, and the model will automatically deny more of the minority race in an effort to uphold the stark difference in recruitment ratio between races. I chose this model because I often hear about people purposefully including specific keywords in their resume just to be accepted by a model. It helps depict the problem that unbiased users must face whether or not they should expend more time and money on finding candidates, or save more time and money to expend their time on more productive assignments.
 
 A Dive into Ethics: I can use confusion matrices to determine the biases in my model and fine tune it. There may be more data representation of a specific group, and I could omit it in place for other diverse groups to express my preference for diversity to the model. If I want a holistic model, I should be meticulous with the source and type of data I will use before automating and generalizing.
+
+2/17
+
+Fully connected convolutional neural networks are not all connected so that the pooling and convolution process can classify, label, and use outputs to apply weights and predict.
+Convolutional layer:
+-passes filter through image pixels to simplify them into their main features and try to classify them
+
+Activation Layer:
+- non-linear functions are used for learning 
+- typically reLu and relu
+Pooling layer: 3d feature map output
+- down sampling features
+- reduces and simplify information while retaining the important pieces
+
+Fully connected layer: 1D feature vector output
+- transforms previous layers into vectors to be used as inputs for the next layer
+- weights are applied to the inputs to predict labels off of the data
