@@ -41,17 +41,15 @@ A Dive into Ethics: I can use confusion matrices to determine the biases in my m
 
 2/17
 
-Fully connected convolutional neural networks are not all connected so that the pooling and convolution process can classify, label, and use outputs to apply weights and predict.
+Fully connected convolutional neural networks are not all connected so that the pooling and convolution process can classify, label, and use outputs to apply weights and predict. The principle difference with CNN is that the image matrices are convoluted to lower dimensions. 
 Convolutional layer:
 -passes filter through image pixels to simplify them into their main features and try to classify them
-
 Activation Layer:
 - non-linear functions are used for learning 
 - typically reLu and relu
 Pooling layer: 3d feature map output
 - down sampling features
 - reduces and simplify information while retaining the important pieces
-
 Fully connected layer: 1D feature vector output
 - transforms previous layers into vectors to be used as inputs for the next layer
 - weights are applied to the inputs to predict labels off of the data
