@@ -53,3 +53,8 @@ Pooling layer: 3d feature map output
 Fully connected layer: 1D feature vector output
 - transforms previous layers into vectors to be used as inputs for the next layer
 - weights are applied to the inputs to predict labels off of the data
+
+2/18
+
+MNIST classification with application to new images. Saved model for use on other images to see how well the model does. 9 image -> 8,  curly 2 image -> 3, provided 7 image -> 7
+https://github.com/gondore/Surestart-trainee-work/blob/main/mnist-new-image.ipynb
