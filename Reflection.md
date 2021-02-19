@@ -44,7 +44,7 @@ A Dive into Ethics: I can use confusion matrices to determine the biases in my m
 Fully connected convolutional neural networks are not all connected so that the pooling and convolution process can classify, label, and use outputs to apply weights and predict. The principle difference with CNN is that the image matrices are convoluted to lower dimensions. 
 
 _Convolutional layer_:
--passes filter through image pixels to simplify them into their main features and try to classify them based off of RGB map
+- passes filter through image pixels to simplify them into their main features and try to classify them based off of RGB map
 
 _Activation Layer_:
 - non-linear functions are used for learning 
