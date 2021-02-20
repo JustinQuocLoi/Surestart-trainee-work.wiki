@@ -62,3 +62,11 @@ _Fully connected layer_: 1D feature vector output
 
 MNIST classification with application to new images. Saved model for use on other images to see how well the model does. 9 image -> 8,  curly 2 image -> 3, provided 7 image -> 7
 https://github.com/gondore/Surestart-trainee-work/blob/main/mnist-new-image.ipynb
+
+2/19
+
+Modification of...
+- epochs-> (50 to 10) faster train time, but around 3 percent lower accuracy (96% to 93%)
+- epochs baseline of 20 with extra callback earlystop 
+- layer depth width 
+- data type transformations
