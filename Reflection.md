@@ -67,6 +67,6 @@ https://github.com/gondore/Surestart-trainee-work/blob/main/mnist-new-image.ipyn
 
 Modification of...
 - epochs-> (50 to 10) faster train time, but around 3 percent lower accuracy (96% to 93%)
-- epochs baseline of 20 with extra callback earlystop 
+- epochs baseline of 50 with extra callback earlystop -> stopped at epoch 22 still with 96%accuracy
 - layer depth width 
 - data type transformations
