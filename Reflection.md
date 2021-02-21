@@ -68,5 +68,6 @@ https://github.com/gondore/Surestart-trainee-work/blob/main/mnist-new-image.ipyn
 Modification of...
 - epochs-> (50 to 10) faster train time, but around 3 percent lower accuracy (96% to 93%)
 - epochs baseline of 50 with extra callback earlystop -> stopped at epoch 22 still with 96%accuracy
-- layer depth width 
+- double width->  94%
+- doubled some layers-> halved training time per epoch, took twice as much epochs for early stop, but could be different GPU use with colab's random gpu assignment, 95% 
 - data type transformations
