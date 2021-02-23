@@ -71,3 +71,11 @@ Modification of...
 - double width->  94%
 - doubled some layers-> halved training time per epoch, took twice as much epochs for early stop, but could be different GPU use with colab's random gpu assignment, 95% 
 - data type transformations
+
+2/20-21
+
+catchup
+
+2/22
+
+used label encoder to convert categorical column to numerical value 0 and 1 to create voice classification model of 95%
