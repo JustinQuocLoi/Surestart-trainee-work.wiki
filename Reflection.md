@@ -79,3 +79,7 @@ catchup
 2/22
 
 used label encoder to convert categorical column to numerical value 0 and 1 to create voice classification model of 95%
+
+2/23
+
+ReLU is often used in CNN's and is like a default for many types of other neural networks for its ability to overcome the gradient from dropping quickly upon backpropogation and its efficiency in computation because of the simple construction. Tanh and sigmoid functions may also be used, but tend to saturate to the whole numbers when values are large or small. These nonlinear functions have a limited sensitivity between the whole numbers -1,0, and 1, so learning becomes a challenge to make weights improve the model. Since ReLu is sparsely activated, the missing information can be ignored and less noised or overfitting will be introduced onto the model. Image detection models can take advantage of ReLu for more accurate models detecting a specific piece of the target image with the negative values converting to zeros.
