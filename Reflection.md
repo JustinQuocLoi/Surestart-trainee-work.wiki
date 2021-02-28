@@ -83,3 +83,19 @@ used label encoder to convert categorical column to numerical value 0 and 1 to c
 2/23
 
 ReLU is often used in CNN's and is like a default for many types of other neural networks for its ability to overcome the gradient from dropping quickly upon backpropogation and its efficiency in computation because of the simple construction. Tanh and sigmoid functions may also be used, but tend to saturate to the whole numbers when values are large or small. These nonlinear functions have a limited sensitivity between the whole numbers -1,0, and 1, so learning becomes a challenge to make weights improve the model. Since ReLu is sparsely activated, the missing information can be ignored and less noised or overfitting will be introduced onto the model. Image detection models can take advantage of ReLu for more accurate models detecting a specific piece of the target image with the negative values converting to zeros.
+
+2/24
+
+Choosing the right loss functions and difference between mean squared error and absolute mean error.
+https://github.com/gondore/Surestart-trainee-work/blob/main/week%203/loss-functions-housing.ipynb
+
+2/25
+
+Changing loss functions in housing to regression based. Using regression based loss function in unison with L2 regularization, droput, and induced overfitting halved accuracy. Using the loss function with induced overfitting by itself led to similar results with the baseline model. The model with binary crossentropy loss still yields the best with 5% increase from the baseline.
+https://github.com/gondore/Surestart-trainee-work/blob/main/week%203/overfitting-solutions.ipynb
+
+2/26
+
+Encoding and decoding cycle in autoencoding. Upsampling use and GANs introduction.
+
+https://github.com/gondore/Surestart-trainee-work/blob/main/week%203/upsampling_and_autoencoders.ipynb
