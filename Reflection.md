@@ -98,4 +98,8 @@ https://github.com/gondore/Surestart-trainee-work/blob/main/week%203/overfitting
 
 Encoding and decoding cycle in autoencoding. Upsampling use and GANs introduction. Autoencoding has a distance function that determines the difference from the decompressed created image from the compressed image. Additionally, an encoding and decoding function are used to compress and decompress the input. Variational autoencoding uses the sum of KL convergence and reconstruction term loss functions to a new loss function and is different from other autoencoders for its ability to use prior fed data to create its own new images, which is why it is called a generative model.
 
-https://github.com/gondore/Surestart-trainee-work/blob/main/week%203/upsampling_and_autoencoders.ipynb
+https://github.com/gondore/Surestart-trainee-work/blo+b/main/week%203/upsampling_and_autoencoders.ipynb
+
+3/1
+
+With the development of more NLP tools, communication can be more convenient, and automatic human resources can be more helpful. However, greater precision when imitating human communication can risk the uninformed of fraudulence through email, social media, and other online outlets. I realize that it is also important to ensure the safety of people from data manipulation alongside the democratization of the practice. 
