@@ -103,3 +103,9 @@ https://github.com/gondore/Surestart-trainee-work/blo+b/main/week%203/upsampling
 3/1
 
 With the development of more NLP tools, communication can be more convenient, and automatic human resources can be more helpful. However, greater precision when imitating human communication can risk the uninformed of fraudulence through email, social media, and other online outlets. I realize that it is also important to ensure the safety of people from data manipulation alongside the democratization of the practice. 
+
+3/18
+
+forgot to give credits for model use on day 24 (3/3) 
+https://github.com/gondore/Surestart-trainee-work/blob/main/week%203/emotiongenderWT.ipynb
+model from user MITESHPUTHRANNEU in https://github.com/MITESHPUTHRANNEU/Speech-Emotion-Analyzer
